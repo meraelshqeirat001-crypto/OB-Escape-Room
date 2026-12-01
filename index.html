@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0f766e"><meta name="description" content="OB Escape Room — Labor & Delivery Clinical Simulator">
-<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="./assets/app-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
 <title>OB Escape Room | Labor & Delivery Simulator</title>
 </head>
 <body>
@@ -14,16 +14,19 @@
 <main>
 <section id="home" class="screen active">
   <div class="hero">
-    <div class="eyebrow" id="eyebrow">CLINICAL SIMULATION • NURSING EDUCATION</div>
-    <h1 id="heroTitle">Think like a nurse.<br><span>Act with confidence.</span></h1>
-    <p id="heroText">Enter the virtual labor room, assess your patient, and make safe nursing decisions through branching clinical scenarios.</p>
-    <div class="hero-meta"><span>✦ Interactive cases</span><span>✦ Decision-based learning</span><span>✦ Instant feedback</span></div>
+    <div class="hero-copy">
+      <div class="eyebrow" id="eyebrow">CLINICAL SIMULATION • NURSING EDUCATION</div>
+      <h1 id="heroTitle">Step into the labor room.<br><span>Make the right decisions.</span></h1>
+      <p id="heroText">Explore realistic obstetric cases, choose nursing interventions, and earn points in a safe virtual learning environment.</p>
+      <div class="hero-meta"><span>✦ Interactive cases</span><span>✦ Clinical decision-making</span><span>✦ Instant feedback</span></div>
+    </div>
+    <div class="hero-photo"><img src="./assets/maternity-hero.jpg" alt="Nurse supporting a pregnant patient in a maternity room"><div class="photo-chip">♡ <span>Learn • Decide • Care</span></div></div>
   </div>
   <div class="section-head"><div><h2 id="casesTitle">Choose your case</h2><p id="casesDesc">Every decision changes what happens next.</p></div><span class="pill">3 CASES</span></div>
   <div class="case-grid">
-    <article class="case-card"><div class="case-icon teal">♡</div><div class="case-tag">LABOR • LEVEL 1</div><h3 id="case1Title">Normal Labor</h3><p id="case1Desc">Support a patient in active labor and monitor maternal-fetal wellbeing.</p><div class="case-bottom"><span>⏱ 4–6 min</span><button class="start" data-case="labor" id="start1">Start case →</button></div></article>
-    <article class="case-card"><div class="case-icon coral">!</div><div class="case-tag">MATERNAL • LEVEL 2</div><h3 id="case2Title">Preeclampsia</h3><p id="case2Desc">Recognize warning signs and prioritize urgent nursing actions.</p><div class="case-bottom"><span>⏱ 5–7 min</span><button class="start" data-case="pre" id="start2">Start case →</button></div></article>
-    <article class="case-card"><div class="case-icon violet">✚</div><div class="case-tag">POSTPARTUM • LEVEL 3</div><h3 id="case3Title">Postpartum Hemorrhage</h3><p id="case3Desc">Identify excessive bleeding and initiate the emergency response.</p><div class="case-bottom"><span>⏱ 5–7 min</span><button class="start" data-case="pph" id="start3">Start case →</button></div></article>
+    <article class="case-card labor-card"><img class="case-photo" src="./assets/case-1.jpg" alt="Maternity care during labor"><div class="case-icon teal">♡</div><div class="case-tag">LABOR • LEVEL 1</div><h3 id="case1Title">Normal Labor</h3><p id="case1Desc">Support a patient in active labor and monitor maternal-fetal wellbeing.</p><div class="case-bottom"><span>⏱ 4–6 min</span><button class="start" data-case="labor" id="start1">Start case →</button></div></article>
+    <article class="case-card pre-card"><img class="case-photo" src="./assets/case-2.jpg" alt="Nurse monitoring a maternal patient"><div class="case-icon coral">!</div><div class="case-tag">MATERNAL • LEVEL 2</div><h3 id="case2Title">Preeclampsia</h3><p id="case2Desc">Recognize warning signs and prioritize urgent nursing actions.</p><div class="case-bottom"><span>⏱ 5–7 min</span><button class="start" data-case="pre" id="start2">Start case →</button></div></article>
+    <article class="case-card pph-card"><img class="case-photo" src="./assets/case-3.jpg" alt="Clinical maternity assessment"><div class="case-icon violet">✚</div><div class="case-tag">POSTPARTUM • LEVEL 3</div><h3 id="case3Title">Postpartum Hemorrhage</h3><p id="case3Desc">Identify excessive bleeding and initiate the emergency response.</p><div class="case-bottom"><span>⏱ 5–7 min</span><button class="start" data-case="pph" id="start3">Start case →</button></div></article>
   </div>
   <div class="notice"><strong>Educational use only</strong><span id="noticeText">This simulator supports learning and does not replace clinical protocols, instructor supervision, or professional judgment.</span></div>
 </section>
