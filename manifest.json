@@ -1,0 +1,13 @@
+{
+  "name": "OB Escape Room | Labor & Delivery Clinical Simulator",
+  "short_name": "OB Escape Room",
+  "description": "Interactive obstetric nursing clinical simulation for learning.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0f766e",
+  "background_color": "#f5faf9",
+  "lang": "en",
+  "icons": []
+}
